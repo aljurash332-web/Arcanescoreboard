@@ -1,0 +1,44 @@
+# ArcaneBoard config. All text uses MiniMessage: https://docs.advntr.dev/minimessage/format.html
+# Tags available in lines: <rank> <player> <bal> <kills> <deaths> <shards> <playtime> <online> <max> <ping>
+
+update-ticks: 20
+
+# --- TITLE ---
+# Default: gradient text version of the logo (works with no resource pack).
+title: "<bold><gradient:#3a00ff:#ff66ff>ARCANE</gradient></bold>"
+# To show the REAL logo image instead, install the resource pack in /resourcepack
+# and replace the title above with this line:
+# title: "<font:arcane:logo>\uE000</font>"
+
+# --- LINES (top to bottom). Empty string = blank spacer line ---
+lines:
+  - ""
+  - "<gradient:#9b5cff:#ff66ff><bold>Rank:</bold></gradient> <rank>"
+  - "<gradient:#9b5cff:#ff66ff><bold>Player:</bold></gradient> <white><player>"
+  - ""
+  - "<light_purple>Bal: <white>$<bal>"
+  - "<light_purple>Kills: <white><kills>"
+  - "<light_purple>Deaths: <white><deaths>"
+  - "<light_purple>Shards: <aqua><shards>"
+  - "<light_purple>Playtime: <white><playtime>"
+  - ""
+  - "<gradient:#9b5cff:#ff66ff><bold>Server</bold></gradient>"
+  - "<white><online>/<max> <gray>online"
+  - "<light_purple>Ping: <white><ping>ms"
+
+# --- RANKS ---
+# Checked top to bottom; a player gets the first rank whose permission "arcane.rank.<key>" they have.
+ranks:
+  owner: "<red><bold>OWNER"
+  admin: "<dark_red><bold>ADMIN"
+  mod: "<blue><bold>MOD"
+  vip: "<gold><bold>VIP"
+default-rank: "<gray>Member"
+
+# Optional: use a PlaceholderAPI placeholder for rank instead (e.g. "%luckperms_prefix%"). Leave "" to use ranks above.
+rank-placeholder: ""
+# Optional: pull shards from a PlaceholderAPI placeholder instead of the built-in /shards system.
+shards-placeholder: ""
+
+# Show a fixed max player count? -1 = use server max-players
+max-players-override: -1

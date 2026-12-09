@@ -1,0 +1,17 @@
+name: ArcaneBoard
+main: net.arcane.board.ArcaneBoard
+version: 1.0.0
+api-version: '1.21'
+description: Custom ARCANE sidebar scoreboard
+softdepend: [Vault, PlaceholderAPI, LuckPerms]
+commands:
+  arcaneboard:
+    description: Reload or toggle the scoreboard
+    usage: /arcaneboard <reload|toggle>
+    aliases: [aboard]
+  shards:
+    description: View or manage shards
+    usage: /shards [give|take|set] <player> <amount>
+permissions:
+  arcane.admin:
+    default: op
